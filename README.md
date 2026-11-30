@@ -32,7 +32,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Arxhsz/Project-Skull-Breaker-v1"><img src="assets/skullbreaker-v1.svg" width="400" alt="SKULLBREAKER V1 — original ESP32 hardware proof of concept"></a>
-      <br><a href="https://github.com/Arxhsz/Project-Skull-Breaker-v1">Original project</a> · <a href="https://github.com/Arxhsz/Project-SKULLBREAKER-v2">Successor</a>
+      <br><a href="https://arxhsz.github.io/Project-Skull-Breaker-v1/">Field manual</a> · <a href="https://github.com/Arxhsz/Project-Skull-Breaker-v1">Source</a> · <a href="https://github.com/Arxhsz/Project-SKULLBREAKER-v2">Successor</a>
     </td>
   </tr>
 </table>
